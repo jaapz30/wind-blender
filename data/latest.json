@@ -8,7 +8,7 @@
       "ecmwf",
       "jma"
     ],
-    "generated_at": "2026-12-23T10:42:05Z",
+    "generated_at": "2026-12-23T17:34:59Z",
     "aliases": {
       "icon": "icon_eu",
       "ecmwf": "ecmwf_ifs",
@@ -102,9 +102,9 @@
         "dir": 233
       },
       "ecmwf": {
-        "wind": 8.7,
+        "wind": 8.5,
         "gust": 15.0,
-        "dir": 230
+        "dir": 229
       }
     },
     {
@@ -115,9 +115,9 @@
         "dir": 225
       },
       "ecmwf": {
-        "wind": 9.7,
-        "gust": 16.9,
-        "dir": 229
+        "wind": 10.0,
+        "gust": 17.3,
+        "dir": 231
       }
     },
     {
@@ -128,9 +128,9 @@
         "dir": 218
       },
       "ecmwf": {
-        "wind": 10.0,
-        "gust": 17.3,
-        "dir": 223
+        "wind": 10.4,
+        "gust": 17.9,
+        "dir": 225
       }
     },
     {
@@ -138,491 +138,491 @@
       "icon": {
         "wind": 10.6,
         "gust": 18.3,
-        "dir": 216
+        "dir": 212
       },
       "ecmwf": {
-        "wind": 10.9,
-        "gust": 18.9,
-        "dir": 213
+        "wind": 11.0,
+        "gust": 19.0,
+        "dir": 216
       }
     },
     {
       "time": "2026-12-23T10:00Z",
       "icon": {
-        "wind": 11.9,
-        "gust": 20.4,
-        "dir": 212
+        "wind": 11.8,
+        "gust": 20.2,
+        "dir": 213
       },
       "ecmwf": {
         "wind": 11.5,
         "gust": 20.2,
-        "dir": 216
+        "dir": 213
       }
     },
     {
       "time": "2026-12-23T11:00Z",
       "icon": {
-        "wind": 12.5,
-        "gust": 21.6,
-        "dir": 214
+        "wind": 12.0,
+        "gust": 20.6,
+        "dir": 212
       },
       "ecmwf": {
-        "wind": 12.9,
-        "gust": 22.4,
-        "dir": 224
+        "wind": 12.8,
+        "gust": 22.0,
+        "dir": 225
       }
     },
     {
       "time": "2026-12-23T12:00Z",
       "icon": {
-        "wind": 13.2,
-        "gust": 22.9,
+        "wind": 12.8,
+        "gust": 22.4,
         "dir": 221
       },
       "ecmwf": {
-        "wind": 13.3,
+        "wind": 13.1,
         "gust": 23.5,
-        "dir": 224
+        "dir": 222
       }
     },
     {
       "time": "2026-12-23T13:00Z",
       "icon": {
-        "wind": 13.1,
-        "gust": 23.9,
-        "dir": 228
+        "wind": 12.8,
+        "gust": 24.3,
+        "dir": 227
       },
       "ecmwf": {
-        "wind": 13.2,
-        "gust": 26.0,
-        "dir": 230
+        "wind": 11.8,
+        "gust": 23.3,
+        "dir": 221
       }
     },
     {
       "time": "2026-12-23T14:00Z",
       "icon": {
-        "wind": 13.2,
-        "gust": 22.9,
-        "dir": 226
+        "wind": 12.9,
+        "gust": 22.4,
+        "dir": 224
       },
       "ecmwf": {
-        "wind": 12.5,
-        "gust": 23.5,
-        "dir": 223
+        "wind": 11.8,
+        "gust": 21.8,
+        "dir": 226
       }
     },
     {
       "time": "2026-12-23T15:00Z",
       "icon": {
         "wind": 12.1,
-        "gust": 23.1,
+        "gust": 22.5,
         "dir": 222
       },
       "ecmwf": {
-        "wind": 12.3,
-        "gust": 22.2,
-        "dir": 230
+        "wind": 11.9,
+        "gust": 20.8,
+        "dir": 223
       }
     },
     {
       "time": "2026-12-23T16:00Z",
       "icon": {
-        "wind": 11.7,
-        "gust": 21.6,
-        "dir": 222
+        "wind": 12.0,
+        "gust": 20.8,
+        "dir": 220
       },
       "ecmwf": {
-        "wind": 12.3,
-        "gust": 21.6,
-        "dir": 231
+        "wind": 12.9,
+        "gust": 22.4,
+        "dir": 230
       }
     },
     {
       "time": "2026-12-23T17:00Z",
       "icon": {
-        "wind": 12.9,
-        "gust": 22.4,
-        "dir": 223
+        "wind": 12.5,
+        "gust": 21.8,
+        "dir": 221
       },
       "ecmwf": {
-        "wind": 14.0,
-        "gust": 24.1,
-        "dir": 231
+        "wind": 14.3,
+        "gust": 24.9,
+        "dir": 236
       }
     },
     {
       "time": "2026-12-23T18:00Z",
       "icon": {
-        "wind": 14.2,
-        "gust": 24.9,
-        "dir": 227
+        "wind": 13.5,
+        "gust": 23.3,
+        "dir": 223
       },
       "ecmwf": {
-        "wind": 14.8,
-        "gust": 25.7,
+        "wind": 15.0,
+        "gust": 26.2,
         "dir": 233
       }
     },
     {
       "time": "2026-12-23T19:00Z",
       "icon": {
-        "wind": 14.6,
-        "gust": 25.7,
-        "dir": 229
+        "wind": 14.8,
+        "gust": 25.9,
+        "dir": 230
       },
       "ecmwf": {
-        "wind": 17.0,
-        "gust": 29.0,
-        "dir": 236
+        "wind": 17.9,
+        "gust": 31.3,
+        "dir": 237
       }
     },
     {
       "time": "2026-12-23T20:00Z",
       "icon": {
-        "wind": 15.6,
-        "gust": 27.6,
-        "dir": 235
+        "wind": 15.2,
+        "gust": 27.2,
+        "dir": 234
       },
       "ecmwf": {
-        "wind": 17.8,
-        "gust": 31.9,
-        "dir": 242
+        "wind": 17.7,
+        "gust": 32.5,
+        "dir": 237
       }
     },
     {
       "time": "2026-12-23T21:00Z",
       "icon": {
-        "wind": 16.6,
-        "gust": 29.5,
-        "dir": 246
+        "wind": 16.7,
+        "gust": 29.4,
+        "dir": 244
       },
       "ecmwf": {
-        "wind": 17.6,
-        "gust": 31.3,
+        "wind": 18.2,
+        "gust": 32.1,
         "dir": 247
       }
     },
     {
       "time": "2026-12-23T22:00Z",
       "icon": {
-        "wind": 15.9,
-        "gust": 29.5,
+        "wind": 15.3,
+        "gust": 29.4,
         "dir": 246
       },
       "ecmwf": {
-        "wind": 17.3,
-        "gust": 30.9,
-        "dir": 254
+        "wind": 17.7,
+        "gust": 31.9,
+        "dir": 255
       }
     },
     {
       "time": "2026-12-23T23:00Z",
       "icon": {
-        "wind": 16.5,
-        "gust": 29.7,
+        "wind": 16.4,
+        "gust": 29.2,
         "dir": 252
       },
       "ecmwf": {
-        "wind": 16.6,
-        "gust": 30.5,
-        "dir": 259
+        "wind": 16.4,
+        "gust": 31.3,
+        "dir": 257
       }
     },
     {
       "time": "2026-12-24T00:00Z",
       "icon": {
-        "wind": 15.4,
-        "gust": 29.4,
-        "dir": 259
+        "wind": 15.7,
+        "gust": 28.8,
+        "dir": 255
       },
       "ecmwf": {
-        "wind": 16.6,
-        "gust": 29.4,
-        "dir": 258
+        "wind": 15.6,
+        "gust": 28.8,
+        "dir": 257
       }
     },
     {
       "time": "2026-12-24T01:00Z",
       "icon": {
-        "wind": 15.9,
-        "gust": 28.0,
-        "dir": 259
+        "wind": 16.4,
+        "gust": 29.0,
+        "dir": 254
       },
       "ecmwf": {
-        "wind": 17.0,
-        "gust": 29.5,
+        "wind": 15.6,
+        "gust": 28.0,
         "dir": 259
       }
     },
     {
       "time": "2026-12-24T02:00Z",
       "icon": {
-        "wind": 16.5,
-        "gust": 29.2,
-        "dir": 262
+        "wind": 16.3,
+        "gust": 30.3,
+        "dir": 258
       },
       "ecmwf": {
-        "wind": 17.2,
-        "gust": 31.7,
-        "dir": 257
+        "wind": 14.8,
+        "gust": 27.4,
+        "dir": 256
       }
     },
     {
       "time": "2026-12-24T03:00Z",
       "icon": {
-        "wind": 16.0,
-        "gust": 29.4,
-        "dir": 264
+        "wind": 17.5,
+        "gust": 31.1,
+        "dir": 262
       },
       "ecmwf": {
-        "wind": 18.0,
-        "gust": 31.1,
-        "dir": 257
+        "wind": 17.4,
+        "gust": 29.7,
+        "dir": 252
       }
     },
     {
       "time": "2026-12-24T04:00Z",
       "icon": {
         "wind": 15.6,
-        "gust": 28.6,
-        "dir": 269
+        "gust": 30.9,
+        "dir": 265
       },
       "ecmwf": {
-        "wind": 19.1,
-        "gust": 33.4,
-        "dir": 269
+        "wind": 18.6,
+        "gust": 33.6,
+        "dir": 263
       }
     },
     {
       "time": "2026-12-24T05:00Z",
       "icon": {
-        "wind": 14.7,
+        "wind": 15.2,
         "gust": 27.6,
-        "dir": 276
+        "dir": 266
       },
       "ecmwf": {
-        "wind": 16.8,
-        "gust": 33.4,
-        "dir": 277
+        "wind": 16.3,
+        "gust": 33.2,
+        "dir": 276
       }
     },
     {
       "time": "2026-12-24T06:00Z",
       "icon": {
-        "wind": 14.6,
-        "gust": 26.8,
-        "dir": 275
+        "wind": 15.0,
+        "gust": 27.8,
+        "dir": 273
       },
       "ecmwf": {
-        "wind": 15.3,
-        "gust": 29.2,
-        "dir": 280
+        "wind": 14.6,
+        "gust": 29.0,
+        "dir": 281
       }
     },
     {
       "time": "2026-12-24T07:00Z",
       "icon": {
-        "wind": 13.5,
-        "gust": 25.7,
-        "dir": 277
+        "wind": 14.5,
+        "gust": 26.2,
+        "dir": 276
       },
       "ecmwf": {
-        "wind": 14.7,
-        "gust": 26.8,
-        "dir": 277
+        "wind": 14.1,
+        "gust": 25.3,
+        "dir": 283
       }
     },
     {
       "time": "2026-12-24T08:00Z",
       "icon": {
-        "wind": 12.8,
-        "gust": 23.5,
-        "dir": 280
+        "wind": 13.3,
+        "gust": 25.7,
+        "dir": 278
       },
       "ecmwf": {
-        "wind": 13.3,
-        "gust": 26.0,
-        "dir": 278
+        "wind": 12.5,
+        "gust": 24.3,
+        "dir": 279
       }
     },
     {
       "time": "2026-12-24T09:00Z",
       "icon": {
-        "wind": 10.7,
-        "gust": 22.4,
-        "dir": 272
+        "wind": 11.9,
+        "gust": 23.1,
+        "dir": 275
       },
       "ecmwf": {
-        "wind": 13.0,
-        "gust": 23.1,
-        "dir": 271
+        "wind": 12.3,
+        "gust": 22.0,
+        "dir": 272
       }
     },
     {
       "time": "2026-12-24T10:00Z",
       "icon": {
-        "wind": 10.5,
-        "gust": 20.2,
-        "dir": 268
+        "wind": 10.9,
+        "gust": 21.8,
+        "dir": 267
       },
       "ecmwf": {
-        "wind": 12.1,
-        "gust": 22.9,
-        "dir": 270
+        "wind": 12.3,
+        "gust": 21.4,
+        "dir": 268
       }
     },
     {
       "time": "2026-12-24T11:00Z",
       "icon": {
-        "wind": 10.2,
-        "gust": 18.1,
-        "dir": 262
+        "wind": 9.6,
+        "gust": 19.0,
+        "dir": 263
       },
       "ecmwf": {
-        "wind": 11.1,
-        "gust": 21.2,
-        "dir": 268
+        "wind": 12.1,
+        "gust": 22.0,
+        "dir": 266
       }
     },
     {
       "time": "2026-12-24T12:00Z",
       "icon": {
-        "wind": 9.9,
-        "gust": 17.9,
-        "dir": 260
+        "wind": 9.2,
+        "gust": 16.5,
+        "dir": 258
       },
       "ecmwf": {
-        "wind": 10.8,
-        "gust": 19.2,
-        "dir": 265
+        "wind": 11.3,
+        "gust": 21.2,
+        "dir": 261
       }
     },
     {
       "time": "2026-12-24T13:00Z",
       "icon": {
-        "wind": 10.1,
-        "gust": 17.5,
-        "dir": 250
+        "wind": 9.7,
+        "gust": 16.5,
+        "dir": 248
       },
       "ecmwf": {
-        "wind": 11.5,
-        "gust": 20.0,
-        "dir": 257
+        "wind": 11.1,
+        "gust": 19.0,
+        "dir": 252
       }
     },
     {
       "time": "2026-12-24T14:00Z",
       "icon": {
-        "wind": 9.3,
-        "gust": 17.5,
-        "dir": 250
+        "wind": 9.4,
+        "gust": 17.3,
+        "dir": 248
       },
       "ecmwf": {
-        "wind": 11.6,
-        "gust": 20.2,
-        "dir": 255
+        "wind": 11.5,
+        "gust": 19.8,
+        "dir": 249
       }
     },
     {
       "time": "2026-12-24T15:00Z",
       "icon": {
-        "wind": 9.0,
-        "gust": 16.5,
+        "wind": 8.5,
+        "gust": 16.1,
         "dir": 246
       },
       "ecmwf": {
-        "wind": 11.2,
-        "gust": 20.2,
-        "dir": 250
+        "wind": 12.1,
+        "gust": 21.2,
+        "dir": 251
       }
     },
     {
       "time": "2026-12-24T16:00Z",
       "icon": {
-        "wind": 8.1,
-        "gust": 15.6,
-        "dir": 243
+        "wind": 7.7,
+        "gust": 14.6,
+        "dir": 240
       },
       "ecmwf": {
-        "wind": 12.0,
-        "gust": 20.8,
+        "wind": 11.6,
+        "gust": 21.2,
         "dir": 251
       }
     },
     {
       "time": "2026-12-24T17:00Z",
       "icon": {
-        "wind": 7.9,
+        "wind": 8.1,
         "gust": 14.0,
-        "dir": 239
+        "dir": 240
       },
       "ecmwf": {
-        "wind": 11.5,
-        "gust": 21.0,
-        "dir": 250
+        "wind": 10.9,
+        "gust": 20.0,
+        "dir": 251
       }
     },
     {
       "time": "2026-12-24T18:00Z",
       "icon": {
-        "wind": 8.0,
-        "gust": 13.8,
-        "dir": 241
+        "wind": 8.4,
+        "gust": 14.2,
+        "dir": 239
       },
       "ecmwf": {
-        "wind": 11.6,
-        "gust": 20.2,
-        "dir": 248
+        "wind": 11.2,
+        "gust": 19.6,
+        "dir": 252
       }
     },
     {
       "time": "2026-12-24T19:00Z",
       "icon": {
-        "wind": 6.9,
-        "gust": 13.8,
-        "dir": 238
+        "wind": 8.3,
+        "gust": 14.2,
+        "dir": 243
       },
       "ecmwf": {
-        "wind": 11.2,
-        "gust": 20.2,
-        "dir": 252
+        "wind": 10.9,
+        "gust": 19.4,
+        "dir": 250
       }
     },
     {
       "time": "2026-12-24T20:00Z",
       "icon": {
-        "wind": 7.0,
-        "gust": 12.8,
-        "dir": 242
+        "wind": 8.9,
+        "gust": 15.2,
+        "dir": 247
       },
       "ecmwf": {
-        "wind": 10.6,
-        "gust": 19.4,
-        "dir": 249
+        "wind": 10.2,
+        "gust": 18.7,
+        "dir": 251
       }
     },
     {
       "time": "2026-12-24T21:00Z",
       "icon": {
-        "wind": 8.3,
-        "gust": 14.0,
-        "dir": 245
+        "wind": 8.8,
+        "gust": 15.6,
+        "dir": 248
       },
       "ecmwf": {
-        "wind": 10.3,
-        "gust": 18.3,
-        "dir": 251
+        "wind": 10.4,
+        "gust": 17.7,
+        "dir": 253
       }
     },
     {
       "time": "2026-12-24T22:00Z",
       "icon": {
-        "wind": 8.5,
-        "gust": 14.8,
-        "dir": 253
+        "wind": 9.2,
+        "gust": 15.7,
+        "dir": 249
       },
       "ecmwf": {
-        "wind": 10.6,
+        "wind": 10.7,
         "gust": 18.3,
         "dir": 255
       }
@@ -630,51 +630,51 @@
     {
       "time": "2026-12-24T23:00Z",
       "icon": {
-        "wind": 9.2,
-        "gust": 15.7,
-        "dir": 258
+        "wind": 10.2,
+        "gust": 17.7,
+        "dir": 252
       },
       "ecmwf": {
-        "wind": 10.2,
-        "gust": 18.1,
-        "dir": 254
+        "wind": 10.6,
+        "gust": 18.3,
+        "dir": 255
       }
     },
     {
       "time": "2026-12-25T00:00Z",
       "icon": {
-        "wind": 9.5,
-        "gust": 16.3,
-        "dir": 259
+        "wind": 10.2,
+        "gust": 17.9,
+        "dir": 257
       },
       "ecmwf": {
-        "wind": 10.9,
-        "gust": 18.9,
+        "wind": 11.0,
+        "gust": 19.0,
         "dir": 256
       }
     },
     {
       "time": "2026-12-25T01:00Z",
       "icon": {
-        "wind": 9.2,
-        "gust": 16.1,
-        "dir": 257
+        "wind": 9.6,
+        "gust": 17.5,
+        "dir": 256
       },
       "ecmwf": {
         "wind": 11.2,
         "gust": 19.4,
-        "dir": 260
+        "dir": 258
       }
     },
     {
       "time": "2026-12-25T02:00Z",
       "icon": {
-        "wind": 8.6,
-        "gust": 15.7,
-        "dir": 257
+        "wind": 9.2,
+        "gust": 16.3,
+        "dir": 255
       },
       "ecmwf": {
-        "wind": 10.8,
+        "wind": 10.7,
         "gust": 19.4,
         "dir": 261
       }
@@ -682,274 +682,274 @@
     {
       "time": "2026-12-25T03:00Z",
       "icon": {
-        "wind": 8.4,
-        "gust": 14.8,
-        "dir": 255
+        "wind": 9.3,
+        "gust": 16.1,
+        "dir": 254
       },
       "ecmwf": {
-        "wind": 10.2,
+        "wind": 9.8,
         "gust": 18.7,
-        "dir": 262
+        "dir": 260
       }
     },
     {
       "time": "2026-12-25T04:00Z",
       "icon": {
-        "wind": 8.2,
-        "gust": 14.6,
-        "dir": 252
+        "wind": 8.5,
+        "gust": 15.9,
+        "dir": 253
       },
       "ecmwf": {
-        "wind": 9.5,
-        "gust": 17.5,
-        "dir": 263
+        "wind": 9.0,
+        "gust": 16.7,
+        "dir": 259
       }
     },
     {
       "time": "2026-12-25T05:00Z",
       "icon": {
-        "wind": 8.0,
-        "gust": 14.0,
-        "dir": 252
+        "wind": 8.2,
+        "gust": 14.6,
+        "dir": 251
       },
       "ecmwf": {
-        "wind": 8.4,
-        "gust": 16.3,
-        "dir": 263
+        "wind": 8.2,
+        "gust": 15.4,
+        "dir": 260
       }
     },
     {
       "time": "2026-12-25T06:00Z",
       "icon": {
-        "wind": 7.7,
-        "gust": 13.4,
-        "dir": 249
+        "wind": 8.1,
+        "gust": 14.0,
+        "dir": 246
       },
       "ecmwf": {
-        "wind": 7.5,
+        "wind": 8.4,
         "gust": 14.4,
-        "dir": 257
+        "dir": 259
       }
     },
     {
       "time": "2026-12-25T07:00Z",
       "icon": {
-        "wind": 7.5,
-        "gust": 13.2,
-        "dir": 249
+        "wind": 8.1,
+        "gust": 13.8,
+        "dir": 246
       },
       "ecmwf": {
-        "wind": 7.8,
-        "gust": 13.2,
-        "dir": 250
+        "wind": 8.2,
+        "gust": 14.4,
+        "dir": 257
       }
     },
     {
       "time": "2026-12-25T08:00Z",
       "icon": {
-        "wind": 7.5,
-        "gust": 12.8,
-        "dir": 245
+        "wind": 8.0,
+        "gust": 13.6,
+        "dir": 241
       },
       "ecmwf": {
-        "wind": 8.2,
+        "wind": 7.9,
         "gust": 14.0,
-        "dir": 247
+        "dir": 252
       }
     },
     {
       "time": "2026-12-25T09:00Z",
       "icon": {
-        "wind": 7.6,
-        "gust": 12.8,
-        "dir": 244
+        "wind": 8.0,
+        "gust": 13.6,
+        "dir": 238
       },
       "ecmwf": {
         "wind": 8.4,
-        "gust": 14.4,
-        "dir": 246
+        "gust": 14.2,
+        "dir": 247
       }
     },
     {
       "time": "2026-12-25T10:00Z",
       "icon": {
-        "wind": 7.6,
-        "gust": 13.0,
-        "dir": 241
+        "wind": 8.5,
+        "gust": 14.6,
+        "dir": 238
       },
       "ecmwf": {
-        "wind": 9.4,
-        "gust": 15.9,
-        "dir": 247
+        "wind": 9.0,
+        "gust": 17.1,
+        "dir": 249
       }
     },
     {
       "time": "2026-12-25T11:00Z",
       "icon": {
-        "wind": 8.0,
-        "gust": 13.8,
-        "dir": 238
+        "wind": 9.3,
+        "gust": 16.1,
+        "dir": 239
       },
       "ecmwf": {
-        "wind": 9.7,
-        "gust": 18.1,
-        "dir": 252
+        "wind": 9.2,
+        "gust": 17.3,
+        "dir": 249
       }
     },
     {
       "time": "2026-12-25T12:00Z",
       "icon": {
-        "wind": 8.6,
-        "gust": 15.0,
-        "dir": 242
+        "wind": 9.2,
+        "gust": 16.1,
+        "dir": 240
       },
       "ecmwf": {
         "wind": 9.7,
-        "gust": 18.3,
-        "dir": 249
+        "gust": 17.9,
+        "dir": 250
       }
     },
     {
       "time": "2026-12-25T13:00Z",
       "icon": {
-        "wind": 8.4,
-        "gust": 15.2,
-        "dir": 241
+        "wind": 9.2,
+        "gust": 16.3,
+        "dir": 242
       },
       "ecmwf": {
-        "wind": 9.2,
-        "gust": 17.7,
+        "wind": 9.0,
+        "gust": 17.9,
         "dir": 246
       }
     },
     {
       "time": "2026-12-25T14:00Z",
       "icon": {
-        "wind": 8.5,
-        "gust": 15.0,
-        "dir": 243
+        "wind": 8.7,
+        "gust": 15.9,
+        "dir": 241
       },
       "ecmwf": {
-        "wind": 9.1,
-        "gust": 17.1,
-        "dir": 247
+        "wind": 8.1,
+        "gust": 16.9,
+        "dir": 241
       }
     },
     {
       "time": "2026-12-25T15:00Z",
       "icon": {
-        "wind": 7.7,
-        "gust": 14.6,
-        "dir": 243
+        "wind": 8.2,
+        "gust": 15.0,
+        "dir": 242
       },
       "ecmwf": {
-        "wind": 8.9,
-        "gust": 15.9,
-        "dir": 245
+        "wind": 7.8,
+        "gust": 14.0,
+        "dir": 244
       }
     },
     {
       "time": "2026-12-25T16:00Z",
       "icon": {
-        "wind": 7.1,
-        "gust": 12.8,
-        "dir": 241
+        "wind": 7.7,
+        "gust": 14.0,
+        "dir": 236
       },
       "ecmwf": {
-        "wind": 8.1,
-        "gust": 15.6,
-        "dir": 243
+        "wind": 8.2,
+        "gust": 14.2,
+        "dir": 244
       }
     },
     {
       "time": "2026-12-25T17:00Z",
       "icon": {
-        "wind": 7.0,
-        "gust": 12.2,
-        "dir": 234
+        "wind": 7.7,
+        "gust": 13.2,
+        "dir": 236
       },
       "ecmwf": {
-        "wind": 7.3,
-        "gust": 13.8,
-        "dir": 240
+        "wind": 7.9,
+        "gust": 14.2,
+        "dir": 239
       }
     },
     {
       "time": "2026-12-25T18:00Z",
       "icon": {
-        "wind": 6.9,
-        "gust": 11.9,
-        "dir": 230
+        "wind": 8.3,
+        "gust": 14.2,
+        "dir": 233
       },
       "ecmwf": {
-        "wind": 7.5,
-        "gust": 12.8,
-        "dir": 239
+        "wind": 8.1,
+        "gust": 13.8,
+        "dir": 237
       }
     },
     {
       "time": "2026-12-25T19:00Z",
       "icon": {
-        "wind": 6.9,
-        "gust": 11.9,
-        "dir": 227
+        "wind": 7.9,
+        "gust": 14.2,
+        "dir": 230
       },
       "ecmwf": {
-        "wind": 7.6,
-        "gust": 13.0,
+        "wind": 8.2,
+        "gust": 14.4,
         "dir": 232
       }
     },
     {
       "time": "2026-12-25T20:00Z",
       "icon": {
-        "wind": 6.9,
-        "gust": 11.7,
-        "dir": 227
-      },
-      "ecmwf": {
         "wind": 7.8,
         "gust": 13.4,
         "dir": 228
+      },
+      "ecmwf": {
+        "wind": 7.5,
+        "gust": 14.2,
+        "dir": 227
       }
     },
     {
       "time": "2026-12-25T21:00Z",
       "icon": {
-        "wind": 7.2,
-        "gust": 12.2,
+        "wind": 8.0,
+        "gust": 13.4,
         "dir": 227
       },
       "ecmwf": {
-        "wind": 8.0,
-        "gust": 13.8,
-        "dir": 227
+        "wind": 7.0,
+        "gust": 12.8,
+        "dir": 219
       }
     },
     {
       "time": "2026-12-25T22:00Z",
       "icon": {
-        "wind": 7.0,
-        "gust": 12.4,
-        "dir": 219
+        "wind": 7.7,
+        "gust": 13.4,
+        "dir": 221
       },
       "ecmwf": {
-        "wind": 7.9,
-        "gust": 13.8,
-        "dir": 221
+        "wind": 7.6,
+        "gust": 13.0,
+        "dir": 217
       }
     },
     {
       "time": "2026-12-25T23:00Z",
       "icon": {
-        "wind": 7.3,
-        "gust": 12.6,
-        "dir": 217
+        "wind": 8.4,
+        "gust": 14.2,
+        "dir": 220
       },
       "ecmwf": {
-        "wind": 8.5,
-        "gust": 14.4,
-        "dir": 221
+        "wind": 8.1,
+        "gust": 14.0,
+        "dir": 220
       }
     }
   ]
